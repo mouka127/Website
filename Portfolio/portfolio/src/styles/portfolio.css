@@ -1,0 +1,72 @@
+.portfolio-header-section{
+  display: flex;
+  justify-content: space-evenly;
+  height: 200px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(228, 228, 228);
+  background-color: white;
+}
+
+.portfolio-title{
+  color: rgb(17, 102, 182);
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.portfolio-section {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: rgb(255, 255, 255);
+  height: 500px;
+  align-items: center;
+}
+
+.portfolio-box{
+  width: 400px;
+  border-width: 1px;
+  border-radius: 30px;
+  padding: 40px;
+  height: 300px;
+  box-shadow: 0px 5px 20px rgba(14, 13, 13, 0.25);
+  transition: 0.5s;
+}
+
+.portfolio-box:hover {
+  box-shadow: 0px 10px 20px rgba(9, 9, 9, 0.5);
+  transition: 0.5s;
+}
+
+.portfolio-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.portfolio-caption{
+  color: rgb(0, 0, 0);
+  font-size: 30px;
+}
+
+.portfolio-img{
+  height: 50px;
+}
+
+.portfolio-info{
+  color: rgb(0, 0, 0);
+}
+
+@media (max-width: 1100px){
+  .portfolio-section{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    height: auto;
+  }
+
+  .portfolio-box{
+    width: 60%;
+    margin: 20px;
+  }
+}
