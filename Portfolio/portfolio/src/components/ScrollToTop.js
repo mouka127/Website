@@ -13,7 +13,7 @@ export default function ScrollToTop() {
   return (
     visible && (
       <a href="#top">
-        <img
+        <button
           src="../arrowup.webp"
           className="scroll-to-top-img"
           id="scrollImg"

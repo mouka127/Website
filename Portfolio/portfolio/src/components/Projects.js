@@ -17,7 +17,7 @@ export default function Projects() {
           link="https://github.com/"
         />
         <Cardbox
-          image="..linkedin3.png"
+          image="../linkedin3.png"
           caption="Other Project"
           text="Another personal project where I explored data analytics and problem solving."
         />

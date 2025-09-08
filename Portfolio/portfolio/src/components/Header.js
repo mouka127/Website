@@ -24,7 +24,7 @@ export default function Header() {
         <a className="link" href="#projects"><p className="projects-button">Projects</p></a>
       </div>
 
-      <img className="logo" src="pics/logo2.png" alt="Logo" />
+      <img className="logo" src="../logo2.png" alt="Logo" />
 
       <div className="right-section">
         <a href="https://www.linkedin.com/in/ahmed-mabrouk-79020621a" target="_blank" rel="noreferrer">
